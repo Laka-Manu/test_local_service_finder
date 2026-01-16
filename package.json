@@ -1,0 +1,8 @@
+{
+  "name": "local-service-finder",
+  "version": "1.0.0",
+  "description": "Simple static web app for CI/CD testing",
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  }
+}
